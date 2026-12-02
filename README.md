@@ -24,4 +24,8 @@ Nov 24 2026
 Nov 25 2026
 - Identifier Variable
 - Declaration Variable
-- 
+
+Desember 2 2026
+- If Statement
+- If else Statement
+- Ternary Operator
