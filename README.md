@@ -29,3 +29,9 @@ Desember 2 2026
 - If Statement
 - If else Statement
 - Ternary Operator
+
+Desember 11 2026
+- Switch True Case
+- loop For
+- while
+- 
