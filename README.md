@@ -50,6 +50,10 @@ NETWORK
 - Medium To Large Network
 - World Wide Network
 
+Desember 22 2026
 
+PROGRAMMING 
+- Do While
+- 
 
 
